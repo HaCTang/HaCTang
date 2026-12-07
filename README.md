@@ -26,8 +26,8 @@ Here are some ideas to get you started:
 - Enjoying powerlifting, vedio games and hiking
 
 🔭 I’m currently working on:
-- Peptides
-- Enzyme engineering
+- Peptides (ncAA and pMHC)
+- Enzyme generation and engineering
 - Forward-processing RL
 - Covalent drugs
 
